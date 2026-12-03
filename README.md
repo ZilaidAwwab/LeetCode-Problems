@@ -9,3 +9,4 @@ This repository contains optimized solutions to various LeetCode problems and po
 | No | Leetcode | Title | Solution | Difficulty | Pattern Used | Time | Space |
 | --- | --- | ----- | -------- | ---------- | -------------- | ----- | ----- |
 | 1 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [Java](./Blind_75/ContainsDuplicate.java) | Easy | HashSet | O(N) | 0(N) |
+| 2 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | [Java](./Blind_75/ValidAnagram.java) | Easy | HashMap | O(N) | 0(N) |
