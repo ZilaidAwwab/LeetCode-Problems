@@ -11,3 +11,4 @@ This repository contains optimized solutions to various LeetCode problems and po
 | 1 | 217 | [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/) | [Java](./Blind_75/ContainsDuplicate.java) | Easy | HashSet | O(N) | 0(N) |
 | 2 | 242 | [Valid Anagram](https://leetcode.com/problems/valid-anagram/) | [Java](./Blind_75/ValidAnagram.java) | Easy | HashMap | O(N) | 0(N) |
 | 3 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | [Java](./Blind_75/TwoSum.java) | Easy | HashMap | O(N) | 0(N) |
+| 4 | 49 | [Group Anagrams](https://leetcode.com/problems/group-anagrams/) | [Java](./Blind_75/GroupAnagrams.java) | Medium | HashMap | O(N * N log N) | 0(N * N) |
